@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761771126858,
+      "tag": "0000_open_norrin_radd",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761771172047,
+      "tag": "0001_stormy_purifiers",
+      "breakpoints": true
+    }
+  ]
+}
